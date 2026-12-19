@@ -1,0 +1,18 @@
+{"ts": 1797648495590, "prefs": {"provider": "codex", "model": "gpt-6.3-astra", "effort": "medium", "fast_mode": false}}
+{"ts": 1797648549842, "event": "turn_started"}
+{"ts": 1797648554289, "usage": {"input_tokens": 4196, "output_tokens": 106, "cache_read_tokens": 0, "cache_write_tokens": 0, "reasoning_tokens": 0}}
+{"ts": 1797648558374, "usage": {"input_tokens": 12185, "output_tokens": 222, "cache_read_tokens": 4193, "cache_write_tokens": 0, "reasoning_tokens": 0}}
+{"ts": 1797648565455, "usage": {"input_tokens": 22694, "output_tokens": 460, "cache_read_tokens": 12179, "cache_write_tokens": 0, "reasoning_tokens": 119}}
+{"ts": 1797648574406, "usage": {"input_tokens": 35327, "output_tokens": 567, "cache_read_tokens": 22685, "cache_write_tokens": 0, "reasoning_tokens": 141}}
+{"ts": 1797648617553, "usage": {"input_tokens": 48885, "output_tokens": 2638, "cache_read_tokens": 35315, "cache_write_tokens": 0, "reasoning_tokens": 247}}
+{"ts": 1797648623091, "usage": {"input_tokens": 64535, "output_tokens": 2780, "cache_read_tokens": 48870, "cache_write_tokens": 0, "reasoning_tokens": 247}}
+{"ts": 1797648634855, "usage": {"input_tokens": 80511, "output_tokens": 2888, "cache_read_tokens": 64517, "cache_write_tokens": 0, "reasoning_tokens": 256}}
+{"ts": 1797648649517, "usage": {"input_tokens": 96691, "output_tokens": 2985, "cache_read_tokens": 80490, "cache_write_tokens": 0, "reasoning_tokens": 256}}
+{"ts": 1797648657197, "usage": {"input_tokens": 113424, "output_tokens": 3085, "cache_read_tokens": 96667, "cache_write_tokens": 0, "reasoning_tokens": 267}}
+{"ts": 1797648671946, "usage": {"input_tokens": 131467, "output_tokens": 3357, "cache_read_tokens": 113397, "cache_write_tokens": 0, "reasoning_tokens": 424}}
+{"ts": 1797648684160, "usage": {"input_tokens": 151145, "output_tokens": 3829, "cache_read_tokens": 131437, "cache_write_tokens": 0, "reasoning_tokens": 461}}
+{"ts": 1797648693394, "usage": {"input_tokens": 171342, "output_tokens": 3967, "cache_read_tokens": 151112, "cache_write_tokens": 0, "reasoning_tokens": 480}}
+{"ts": 1797648713214, "usage": {"input_tokens": 192397, "output_tokens": 4363, "cache_read_tokens": 171306, "cache_write_tokens": 0, "reasoning_tokens": 584}}
+{"ts": 1797648724293, "usage": {"input_tokens": 213944, "output_tokens": 4464, "cache_read_tokens": 192358, "cache_write_tokens": 0, "reasoning_tokens": 607}}
+{"ts": 1797648736850, "usage": {"input_tokens": 235829, "output_tokens": 4546, "cache_read_tokens": 213902, "cache_write_tokens": 0, "reasoning_tokens": 613}}
+{"ts": 1797648736869, "event": "turn_committed"}
