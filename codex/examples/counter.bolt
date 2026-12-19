@@ -1,0 +1,12 @@
+counter := fn() {
+  n := 0
+  fn() {
+    n = n + 1
+    n
+  }
+}
+a := counter()
+b := counter()
+print(a())
+print(a())
+print(b())

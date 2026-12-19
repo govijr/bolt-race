@@ -1,0 +1,6 @@
+users := [{"id": 7, "active": true}, {"id": 9, "active": false}, {"id": 12, "active": true}]
+ids := []
+for user in users {
+  if user["active"] { push(ids, user["id"]) }
+}
+print(ids)

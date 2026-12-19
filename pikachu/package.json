@@ -1,0 +1,17 @@
+{
+  "name": "bolt-agent-lang",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": { "bolt": "dist/cli.js" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "typescript": "~5.9.3"
+  }
+}

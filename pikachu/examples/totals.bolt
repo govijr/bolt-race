@@ -1,0 +1,8 @@
+sales := {"east": [3, 7], "west": [4, 8, 2]}
+totals := {}
+for region in keys(sales) {
+  sum := 0
+  for amount in sales[region] { sum = sum + amount }
+  totals[region] = sum
+}
+print(totals)

@@ -1,0 +1,5 @@
+total := 0
+for n in [2, 3, 5, 7] {
+  total = total + n
+}
+print(total)

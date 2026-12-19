@@ -1,0 +1,9 @@
+prime := fn(n) {
+  for d in range(2, n) {
+    if n % d == 0 { return false }
+  }
+  return true
+}
+for n in range(2, 30) {
+  if prime(n) { print(n) }
+}

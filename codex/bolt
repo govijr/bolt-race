@@ -1,0 +1,21 @@
+#!/usr/bin/env node
+import { readFileSync } from "node:fs"
+import { run, BoltError } from "./src/bolt.ts"
+
+const [command, file, ...extra] = process.argv.slice(2)
+try {
+  if (command !== "run" || !file || extra.length)
+    throw new BoltError(0, "Expected one source file", "Use bolt run file.bolt")
+  let source
+  try {
+    source = readFileSync(file, "utf8")
+  } catch {
+    throw new BoltError(0, "Cannot read " + file, "Check the file path and read permissions")
+  }
+  run(source, console.log)
+} catch (error) {
+  const problem = error instanceof BoltError ? error :
+    new BoltError(0, "Interpreter failure", "Reduce the program and report this bug")
+  console.error(JSON.stringify(problem))
+  process.exitCode = 1
+}

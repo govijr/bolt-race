@@ -1,0 +1,7 @@
+text := "Red blue red green blue red"
+counts := {}
+for word in split(lower(text), " ") {
+  if counts[word] == null { counts[word] = 0 }
+  counts[word] = counts[word] + 1
+}
+print(counts)

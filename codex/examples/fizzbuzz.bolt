@@ -1,0 +1,6 @@
+for n in range(1, 101) {
+  label := ""
+  if n % 3 == 0 { label = "Fizz" }
+  if n % 5 == 0 { label = label + "Buzz" }
+  print(if label == "" { n } else { label })
+}

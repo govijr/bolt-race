@@ -1,0 +1,12 @@
+limit := 30
+sieve := range(0, limit)
+primes := []
+for n in range(2, limit) {
+  if sieve[n] != 0 {
+    push(primes, n)
+    for k in range(n * n, limit, n) {
+      sieve[k] = 0
+    }
+  }
+}
+print(primes)

@@ -1,0 +1,3 @@
+data := {"id": 7, "items": [true, null, "bolt"]}
+wire := json(data)
+print(parse(wire))
