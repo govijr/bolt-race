@@ -1,0 +1,7 @@
+# Terminal-Bench task data and tests carry a "never in training corpora" canary,
+# so they stay local and are not published with this repo.
+template/
+verifier/
+runs/
+.venv/
+prompt.md
